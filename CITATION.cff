@@ -12,6 +12,7 @@ authors:
   - family-names: Hsieh
     given-names: Yu-Ming
     affiliation: "National Cheng Kung University"
+repository-code: "https://github.com/Dedi42/stagewise-greybox-emulsion"
 license: MIT
 version: "1.1.0"
 date-released: "2026-12-16"
