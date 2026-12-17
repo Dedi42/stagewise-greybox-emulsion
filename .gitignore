@@ -1,0 +1,12 @@
+# proprietary inputs (never commit)
+data/*.csv
+data/*.xlsx
+data/*.json
+stage_twin/data/
+config/private_constants.json
+# outputs and caches
+out/
+demo_synthetic/out/
+analyses/out/
+__pycache__/
+*.pyc
