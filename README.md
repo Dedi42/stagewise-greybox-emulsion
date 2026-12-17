@@ -2,7 +2,7 @@
 
 *Stage-wise Bayesian grey-box model for few-batch emulsion polymerization: code, frozen forecast and synthetic demo*, version 1.1.0. Companion record of the article
 *A stage-wise Bayesian grey-box model for few-batch emulsion polymerization: evidence-labelled recipe effects and next-batch selection* (D. Surahman, S.-S. Yu and Y.-M. Hsieh, National Cheng Kung University; submitted to
-*Computers & Chemical Engineering*). Archived release: Zenodo, DOI [deposit DOI]. Repository: https://github.com/Dedi42/stagewise-greybox-emulsion.
+*Computers & Chemical Engineering*). Archived release: Zenodo, DOI [(https://doi.org/10.5281/zenodo.25319441)]. Repository: https://github.com/Dedi42/stagewise-greybox-emulsion.
 
 **What the model does.** Nine blocks (M1–M9) link recipe levers to the specification properties (size, PDI, conversion,
 solids, viscosity, T_g, pH) through mechanistic states (seed-stage radical flux, emulsifier, blend time, cook-out time).
@@ -10,7 +10,7 @@ Each block is a textbook relation with literature priors (`stage_twin/PRIORS_and
 (cut Bayesian inference, adaptive Metropolis), and every lever effect is tagged by its evidence: production, pilot, both or
 theory only. `stage_twin` is the code name of the stage-wise grey-box model.
 The methods, equations, priors, posteriors and validation are documented in the Supplementary Material of the article
-(PDF and xlsx tables).
+(xlsx tables).
 
 | Folder | Content |
 |---|---|
