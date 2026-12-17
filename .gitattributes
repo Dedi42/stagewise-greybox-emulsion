@@ -1,0 +1,4 @@
+# keep the frozen forecast byte-identical (SHA-256 checksums)
+frozen_forecast/** -text
+*.pkl binary
+*.pdf binary
