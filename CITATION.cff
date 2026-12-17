@@ -1,0 +1,17 @@
+cff-version: 1.2.0
+message: "If you use this code or the frozen forecast, please cite the article and the Zenodo record."
+title: "Stage-wise Bayesian grey-box model for few-batch emulsion polymerization: code, frozen forecast and synthetic demo"
+abstract: "Code of the stage-wise grey-box model, normalized scripts of the additional analyses (E1–E19), the frozen forecast (normalized, rounded public copies; hash-locked originals withheld, SHA-256 listed) and a synthetic demo. Code: MIT; data (frozen forecast files, Table S27, synthetic demo data): CC BY 4.0. Version 1.1.0 corresponds to the submitted manuscript."
+authors:
+  - family-names: Surahman
+    given-names: Dedi
+    affiliation: "National Cheng Kung University"
+  - family-names: Yu
+    given-names: Sheng-Sheng
+    affiliation: "National Cheng Kung University"
+  - family-names: Hsieh
+    given-names: Yu-Ming
+    affiliation: "National Cheng Kung University"
+license: MIT
+version: "1.1.0"
+date-released: "2026-12-16"

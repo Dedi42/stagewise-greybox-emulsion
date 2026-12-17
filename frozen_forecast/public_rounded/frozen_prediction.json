@@ -1,0 +1,29 @@
+{
+ "_note": "Rounded public copy of the normalized frozen file (see ../NOTE_ON_NORMALIZATION.md): recipe levels as ratio to the reference recipe (x ref, 2 decimals), seed temperature as dT (K) from the reference, PDI threshold as ratio to PDI_spec; probabilities to 2 decimals, Monte Carlo standard errors to 3 decimals. The full-precision file is withheld; its SHA-256 is listed in ../SHA256SUMS_originals.txt.",
+ "stamp": "2026-11-30 22:44",
+ "sha": "db3f4f85c17354ad",
+ "docx_sha256": "61b904b05d368d75c031d5045ac73b718f1caca28b53360725a815f14c773248",
+ "P_PDI_below_0p53_PDI_spec": [
+  0.05,
+  0.81
+ ],
+ "best": {
+  "SP0_rel": 1.33,
+  "SPaq_rel": 0.7,
+  "t_shot_rel": 0.57,
+  "N_seed_rel": 1.0,
+  "dT_seed_mean20_K": 0.0
+ },
+ "P_joint": [
+  0.38,
+  0.73
+ ],
+ "P_three": [
+  0.42,
+  0.87
+ ],
+ "mc_se": [
+  0.013,
+  0.012
+ ]
+}

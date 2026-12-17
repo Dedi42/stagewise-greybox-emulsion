@@ -1,0 +1,15 @@
+item,unit,recipe,p05,median,p95,P_spec
+D_z at discharge,"x Dz,spec",present,0.78,0.91,1.06,0.86
+D_z at discharge,"x Dz,spec",confirmation,0.76,0.88,1.02,0.94
+D_z of product,"x Dz,spec",present,0.84,1.05,1.30,0.34
+D_z of product,"x Dz,spec",confirmation,0.82,1.03,1.26,0.42
+PDI at discharge,"x PDI,spec",present,0.53,0.98,1.71,0.52
+PDI at discharge,"x PDI,spec",confirmation,0.17,0.38,0.75,0.99
+conversion at end of batch,%,present,94.62,97.32,99.91,0.93
+conversion at end of batch,%,confirmation,94.93,97.32,100.00,0.94
+viscosity at mid-window solids,"x eta,spec",present,0.05,0.17,5.60,0.90
+viscosity at mid-window solids,"x eta,spec",confirmation,0.06,0.20,137.17,0.85
+T_g,°C,present,-8.09,0.13,7.74,
+T_g,°C,confirmation,-8.71,-0.09,8.21,
+pH at discharge,–,present,1.5,2.0,2.3,
+pH at discharge,–,confirmation,1.5,2.0,2.4,

@@ -1,0 +1,74 @@
+{
+ "_comment": "TEMPLATE. Copy to config/private_constants.json (not distributed, listed in .gitignore) and replace every null. The values are the confidential reference recipe, plant ranges, specification limits and vessel geometry of the plant; they are not shared. Units are given in the key names (phm, parts per hundred monomer; min; h; rpm; nm; mPa s; %; m; m3).",
+ "recipe_ref": {
+  "_comment": "reference recipe = production protocol of B12; the code states levels as ratios to these values (x ref)",
+  "SP0_phm": null,
+  "SPaq_phm": null,
+  "SPtot_phm": null,
+  "DFaq_phm": null,
+  "DFfed_centre_phm": null,
+  "S0_phm": null,
+  "t_shot_min": null,
+  "feed_h": null,
+  "rpm_seed": null
+ },
+ "plant_range_max": {
+  "_comment": "top of the plant range (bottom = 0); the code states these levers as a fraction of the range (0-1)",
+  "KCl_phm": null,
+  "seed_ext_phm": null,
+  "DF_shot_phm": null
+ },
+ "T_seed_ref_C": null,
+ "minor_comonomers": {
+  "_comment": "the two minor functional comonomers, coded M3 and M4 in the public code: column = name of the column in the private data files (recipe, phm); Tg_K = homopolymer Tg (K, Polymer Handbook); dH_MJ_per_kg = heat of polymerization (MJ/kg)",
+  "M3": {"column": null, "Tg_K": null, "dH_MJ_per_kg": null},
+  "M4": {"column": null, "Tg_K": null, "dH_MJ_per_kg": null}
+ },
+ "timing": {
+  "_comment": "seed_stage_min = start of the feed after the start of the batch; t_end_min = batch time (end-of-batch sample)",
+  "seed_stage_min": null,
+  "t_end_min": null
+ },
+ "spec": {
+  "_comment": "product specification; conversion X_pct may also be stated in the article. Optional extra key: eta_gel_mPas (gel indicator of extra_analyses.py, default 1e4)",
+  "Dz_nm": null,
+  "PDI": null,
+  "eta_mPas": null,
+  "X_pct": null,
+  "solids_pct": [null, null],
+  "pH": [null, null],
+  "coagulum_pct": null,
+  "eta_eval_solids_pct": null
+ },
+ "size_model": {
+  "_comment": "centring constants of the D_z and stripping blocks (nm) and of the mass-balance solids (%)",
+  "Dz_ref_nm": null,
+  "Dz_strip_centre_nm": null,
+  "SC_ref_pct": null
+ },
+ "geometry": {
+  "_comment": "Po = impeller power number; vessel_T_m = vessel diameter; V_seed_m3 / V_full_m3 = liquid volume at the seed stage / at the end; t_shot_min and discharge_pH are the typical values used in scaleup_checks.py",
+  "pilot": {"impeller_D_m": null, "vessel_T_m": null, "Po": null, "rpm_seed": null, "V_seed_m3": null, "V_full_m3": null, "t_shot_min": null, "discharge_pH": null},
+  "prod": {"impeller_D_m": null, "vessel_T_m": null, "Po": null, "rpm_seed": null, "V_seed_m3": null, "V_full_m3": null, "t_shot_min": null, "discharge_pH": null}
+ },
+ "t_shot_bounds": [null, null],
+ "_comment_t_shot_bounds": "lower bound of the latent seed-shot time and floor of sampled seed-shot times, in the units of t_shot_min (stage_twin.PDIBlock)",
+ "seed_dT_profiles_K": {"B7": null, "B8": null, "B9": null, "B10": null, "B11": null},
+ "_comment_seed_dT_profiles_K": "logged seed-stage temperature profiles, dT = T - T_ref (K), 15 equally spaced points over the early seed stage, per batch (stage_twin.load: radical-flux index)",
+ "mu_water_seed_Pa_s": null,
+ "_comment_mu_water_seed_Pa_s": "water viscosity at the seed-stage conditions, Pa s (scaleup_checks.py: Reynolds number and Kolmogorov scale)",
+ "inprocess_wp_per_conv": {"0.1": null, "0.2": null, "0.4": null, "0.6": null, "1.0": null},
+ "_comment_inprocess_wp_per_conv": "recipe constant: polymer mass fraction of the latex per unit conversion (wp / (X/100)) at these fractions of the batch time; used only by analyses/e1, e3 (soft sensor)",
+ "column_aliases": {
+  "_comment": "optional: map column names of the private data files to the names used by the code (X_end, Dz_end, PDI_end for the end-of-batch values), e.g. {\"<column in data>\": \"X_end\"}"
+ },
+ "scale_aliases": {
+  "_comment": "optional: map the scale labels used in the private data files to 'pilot' and 'prod', e.g. {\"<label in data>\": \"pilot\"}; leave empty if the data already use 'pilot' and 'prod'"
+ },
+ "earlier_models_xlsx": {
+  "_comment": "optional: private workbook with the per-batch predictions of the earlier PBE models (columns batch/B, Dz_p, PDI_p, Dz_tw, PDI_tw, X_tw, t); leave path null to skip those comparisons",
+  "path": null,
+  "sheet_v3": null,
+  "sheet_original": null
+ }
+}
